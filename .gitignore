@@ -1,0 +1,21 @@
+# Secrets and local environment files
+.env
+*.env
+!.env.example
+secrets/
+*.key
+*.pem
+*service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Spark & logs
+logs/
+spark-warehouse/
+derby.log
+metastore_db/
